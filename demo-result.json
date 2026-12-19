@@ -1,0 +1,212 @@
+{
+  "verdict": "enter_with_caveats",
+  "deadline": {
+    "value": "Friday, December 18, 2026, 11:59 p.m.",
+    "timezone": "PT",
+    "evidence": "ends Friday, December 18, 2026, 11:59 p.m. PT",
+    "conflicts": [
+      {
+        "source": "announcement-email.txt",
+        "value": "Tuesday, December 15 at 11:59 p.m. PT"
+      },
+      {
+        "source": "https://subq.ai/contextmax",
+        "value": "Friday, Dec 18, 11:59 p.m. PT"
+      }
+    ]
+  },
+  "eligibility": {
+    "ok": true,
+    "reasons": [
+      "Age 20 satisfies the 18+ requirement.",
+      "China is not among the excluded regions named in the provided sources.",
+      "Entrant must still satisfy sanctions/restricted-party checks and any employer-government rules."
+    ],
+    "evidence": [
+      "at least 18 years old and the age of majority where you live",
+      "not a resident of Quebec, Italy or Brazil",
+      "not a resident of, located in, or ordinarily resident in Cuba, Iran, North Korea, Russia, Belarus, Syria",
+      "not named on a U.S. government restricted-party list"
+    ]
+  },
+  "prizes": [
+    {
+      "name": "Grand Prize",
+      "amount": "$20,000",
+      "cash_vs_credits": "$10,000 cash + $10,000 in API credits",
+      "evidence": [
+        "Grand Prize Best overall project. $20,000",
+        "Each prize is awarded half in cash and half in SubQ API credits."
+      ]
+    },
+    {
+      "name": "Best Coding Application",
+      "amount": "$5,000",
+      "cash_vs_credits": "$2,500 cash + $2,500 in API credits",
+      "evidence": [
+        "Best Coding Application Pushes the boundaries of repository-scale coding. $5,000",
+        "Each prize is awarded half in cash and half in SubQ API credits."
+      ]
+    },
+    {
+      "name": "Best Document Intelligence",
+      "amount": "$5,000",
+      "cash_vs_credits": "$2,500 cash + $2,500 in API credits",
+      "evidence": [
+        "Best Document Intelligence Finds insight across massive amounts of information. $5,000",
+        "Each prize is awarded half in cash and half in SubQ API credits."
+      ]
+    },
+    {
+      "name": "Best Agent Workflow",
+      "amount": "$5,000",
+      "cash_vs_credits": "$2,500 cash + $2,500 in API credits",
+      "evidence": [
+        "Best Agent Workflow Builds new harnesses, multi-agent systems or long-horizon workflows. $5,000",
+        "Each prize is awarded half in cash and half in SubQ API credits."
+      ]
+    },
+    {
+      "name": "Most Viral",
+      "amount": "$5,000",
+      "cash_vs_credits": "$2,500 cash + $2,500 in API credits",
+      "evidence": [
+        "Most Viral Best launch post, as picked by the judges. Reach on X is one factor. $5,000",
+        "Each prize is awarded half in cash and half in SubQ API credits."
+      ]
+    }
+  ],
+  "must_submit": [
+    {
+      "item": "Build a project using SubQ Savant via SubQ API, OpenCode or Vercel.",
+      "evidence": [
+        "Build a project that uses SubQ Savant through the SubQ API",
+        "OpenCode or Vercel"
+      ]
+    },
+    {
+      "item": "Keep code in a public repository and explain Savant use in README.",
+      "evidence": [
+        "keep its code in a public repository",
+        "The README must explain how the project uses Savant"
+      ]
+    },
+    {
+      "item": "Post on X from a public account with repo link, demo/screenshots, @subquadratic tag, and both hashtags.",
+      "evidence": [
+        "Post it on X from a public account.",
+        "a link to the project's public code repository",
+        "a demo video or screenshots",
+        "a tag of @subquadratic",
+        "the hashtags #BuiltWithSavant and #contest"
+      ]
+    },
+    {
+      "item": "Submit the entry form at subq.ai/contextmax with required entrant and project links.",
+      "evidence": [
+        "Submit the entry form at subq.ai/contextmax",
+        "full name, email address, X handle, country of residence, the link to your X post, the link to your repository",
+        "confirmation that you are 18 or older and agree to these Official Rules"
+      ]
+    },
+    {
+      "item": "Both the X post and entry form must be completed during the contest period.",
+      "evidence": "An entry is complete only when both the X post and the entry form are in."
+    }
+  ],
+  "ai_rules": {
+    "allowed": null,
+    "notes": "No source explicitly addresses AI-assisted entries. Rules still require original work, credited third-party/open-source code, and meaningful Savant use for core long-context work; other models are allowed alongside Savant.",
+    "evidence": [
+      "be the entrant's original work.",
+      "Third-party and open-source code is allowed if its license permits that use and it is credited",
+      "Using other models alongside Savant is allowed",
+      "make meaningful use of Savant for the project's core long-context work"
+    ]
+  },
+  "traps": [
+    {
+      "trap": "Announcement email gives an earlier deadline than the Official Rules; use the Official Rules.",
+      "evidence": [
+        "Entries close Tuesday, December 15 at 11:59 p.m. PT.",
+        "ends Friday, December 18, 2026, 11:59 p.m. PT"
+      ]
+    },
+    {
+      "trap": "Sponsor gets limited publicity/repost rights for 12 months after winners are announced.",
+      "evidence": [
+        "By entering, each entrant lets Sponsor show, describe, link to and repost the entry, its demo and the entrant's X post, worldwide and without payment",
+        "for 12 months after winners are announced"
+      ]
+    },
+    {
+      "trap": "Taxes are on the winner, including tax on API credits; non-U.S. winners file W-8BEN and may face withholding.",
+      "evidence": [
+        "Winners are responsible for all taxes on their prize, including the value of the credits.",
+        "All other winners must provide a Form W-8BEN",
+        "Sponsor may be required to withhold U.S. tax from the cash portion."
+      ]
+    },
+    {
+      "trap": "Prize payment requires eligibility/restricted-party checks and timely paperwork.",
+      "evidence": [
+        "Before paying any prize, Sponsor will check potential winners and team members against U.S. restricted-party lists.",
+        "A potential winner must reply within 5 days.",
+        "Within 10 days after that, they must return"
+      ]
+    },
+    {
+      "trap": "API credits are not cash and prizes are not transferable.",
+      "evidence": [
+        "Credits are added to the winner's SubQ account, have no cash value",
+        "Prizes can't be transferred or exchanged"
+      ]
+    },
+    {
+      "trap": "Team prize is paid only to the lead entrant, not split by Sponsor.",
+      "evidence": [
+        "Any prize is paid in full to the lead entrant only.",
+        "Sponsor does not split prizes"
+      ]
+    },
+    {
+      "trap": "Residency exclusions include Quebec, Italy and Brazil, plus sanctioned regions.",
+      "evidence": [
+        "not a resident of Quebec, Italy or Brazil",
+        "not a resident of, located in, or ordinarily resident in Cuba, Iran, North Korea, Russia, Belarus, Syria"
+      ]
+    },
+    {
+      "trap": "Entry limit is three projects per person or team.",
+      "evidence": "Limit: 3 entries per person or team."
+    },
+    {
+      "trap": "Dispute terms include individual arbitration and no class action, where legally enforceable.",
+      "evidence": [
+        "binding individual arbitration",
+        "not as part of a class action"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "Deadline",
+      "sources_disagree": [
+        "announcement-email.txt: \"Entries close Tuesday, December 15 at 11:59 p.m. PT.\"",
+        "https://subq.ai/contextmax: \"Deadline: Friday, Dec 18, 11:59 p.m. PT\"",
+        "https://subq.ai/contextmax/rules: \"ends Friday, December 18, 2026, 11:59 p.m. PT\""
+      ],
+      "resolution": "Official Rules win: Friday, December 18, 2026, 11:59 p.m. PT."
+    }
+  ],
+  "next_steps": [
+    "Use the Official Rules deadline: Friday, December 18, 2026, 11:59 p.m. PT.",
+    "Confirm no restricted-party or comprehensive-sanctions issue applies to the entrant or team.",
+    "Build the project so Savant does the core long-context work, and document that use in the README.",
+    "Push code to a public repo and prepare a demo video or screenshots.",
+    "Post on X from a public account with @subquadratic, #BuiltWithSavant, #contest, repo link, and demo.",
+    "Submit the subq.ai/contextmax form with all required links and entrant details.",
+    "Prepare for W-8BEN/tax withholding and respond within 5 days if contacted as a potential winner.",
+    "Keep to at most three projects, each with its own X post and form."
+  ]
+}
